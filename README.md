@@ -6,6 +6,8 @@
 
 > Sample data in the browser. No database is connected and it is not ready to handle real money.
 
+**[Live demo](https://nitip-roudhotul-jannah.vercel.app)**
+
 ## Features
 
 - Orders open only during the weekly window
